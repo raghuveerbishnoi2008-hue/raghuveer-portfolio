@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raghuveer Portfolio</title>
+
+  <style>
+    /* === RESET === */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: #e6f0ff;
+      background-image: radial-gradient(circle at top left, #0077ff33, transparent),
+                        radial-gradient(circle at bottom right, #0077ff33, transparent);
+      color: #2b2b2b;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    /* HEADER */
+    header { text-align: center; padding: 20px 0; }
+    header h1 { font-size: 2.4rem; font-weight: 700; color: #0077ff; }
+    header hr { width: 60%; margin: 12px auto; border-top: 2px solid #dfe7ff; }
+
+    header img {
+      margin-top: 20px;
+      width: 150px; height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #0077ff;
+      transition: .3s;
+    }
+    header img:hover { transform: scale(1.08); }
+
+    /* NAVIGATION */
+    nav { margin-top: 25px; }
+    nav h2 { font-size: 1.2rem; color: #0077ff; margin-bottom: 12px; text-decoration: underline; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      padding: 8px 18px;
+      text-decoration: none;
+      border-radius: 30px;
+      border: 1px solid #0077ff;
+      background: #ffffff;
+      color: #0077ff;
+      transition: .3s;
+    }
+    nav a:hover {
+      background: #0077ff;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 119, 255, .4);
+    }
+
+    /* CARDS */
+    section { margin-top: 35px; }
+    .card {
+      background: #ffffff;
+      padding: 22px 25px;
+      border-radius: 14px;
+      border: 1px solid #e0e0e0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: .3s;
+    }
+    .card:hover { transform: translateY(-4px); }
+
+    section h2 { color: #0077ff; margin-bottom: 10px; font-size: 1.4rem; }
+    li { margin: 6px 0; }
+
+    /* SKILLS */
+    .skills-list {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .skill {
+      background: #0077ff;
+      padding: 7px 14px;
+      color: #ffffff;
+      border-radius: 20px;
+      font-size: .9rem;
+      transition: .2s;
+    }
+    .skill:hover { transform: scale(1.08); }
+
+    /* DETAILS GRID */
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .detail-box {
+      background: #eef6ff;
+      padding: 12px 15px;
+      border-radius: 8px;
+      border-left: 4px solid #0077ff;
+    }
+    .detail-label { font-weight: 600; color: #005fcc; }
+
+    /* MOBILE */
+    @media(max-width: 600px){
+      .details-grid { grid-template-columns: 1fr; }
+      header img { width: 120px; height: 120px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Raghuveer Portfolio</h1>
+      <hr>
+      <img src="photo.jpg" alt="Profile Photo">
+      <hr>
+
+      <nav>
+        <h2>Navigate Buttons</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#links">Links</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#other-details">Other Details</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="card">
+        <h2>Welcome</h2>
+        <p>This is the portfolio of <strong>Raghuveer</strong>, a B.Tech student at NIT Jalandhar passionate about coding and design.</p>
+      </section>
+
+      <section id="links" class="card">
+        <h2>Links</h2>
+        <ul>
+          <li><a href="https://github.com/raghuveerbishnoi2008-hue" target="_blank">GitHub Profile</a></li>
+          <li><a href="mailto:raghuveerbishnoi2008@gmail.com">Email Me</a></li>
+        </ul>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <ol>
+          <li>Email: <a href="mailto:raghuveerbishnoi2008@gmail.com">raghuveerbishnoi2008@gmail.com</a></li>
+          <li>Phone: <a href="tel:+917425862656">+91 7425862656</a></li>
+        </ol>
+      </section>
+
+      <section id="about" class="card">
+        <h2>About Me</h2>
+        <ul>
+          <li>Currently B.Tech at NIT Jalandhar</li>
+          <li>Hobbies: hockey, technology, coding</li>
+          <li>Skills: Python & Web Development</li>
+        </ul>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Skills</h2>
+        <div class="skills-list">
+          <span class="skill">Problem Solving</span>
+          <span class="skill">HTML</span>
+          <span class="skill">Python</span>
+          <span class="skill">GitHub</span>
+        </div>
+      </section>
+
+      <section id="education" class="card">
+        <h2>Education</h2>
+        <p>B.Tech — NIT Jalandhar (2025-2029)</p>
+      </section>
+
+      <section id="projects" class="card">
+        <h2>Projects</h2>
+        <ul>
+          <li>Personal Portfolio Website using HTML + CSS</li>
+        </ul>
+      </section>
+
+      <!-- ============= OTHER DETAILS RESTORED 👍 ============= -->
+      <section id="other-details" class="card">
+        <h2>Other Details</h2>
+        <div class="details-grid">
+
+          <div class="detail-box">
+            <div class="detail-label">Father's Name:</div>
+            <div class="detail-value">Sahiram Bishnoi</div>
+          </div>
+
+          <div class="detail-box">
+            <div class="detail-label">Mother's Name:</div>
+            <div class="detail-value">Rampyari Devi</div>
+          </div>
+
+          <div class="detail-box">
+            <div class="detail-label">Occupation:</div>
+            <div class="detail-value">Policeman</div>
+          </div>
+
+          <div class="detail-box">
+            <div class="detail-label">Address:</div>
+            <div class="detail-value">Lohawat, Jodhpur (Rajasthan)</div>
+          </div>
+
+          <div class="detail-box">
+            <div class="detail-label">Emergency Contact:</div>
+            <div class="detail-value">+91 9414872656</div>
+          </div>
+
+        </div>
+      </section>
+      <!-- ===================================================== -->
+
+    </main>
+  </div>
+</body>
+</html>
